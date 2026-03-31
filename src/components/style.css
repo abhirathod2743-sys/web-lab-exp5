@@ -1,0 +1,13 @@
+.container {
+  text-align: center;
+  background-color: darkblue;
+  padding: 40px;
+  border-radius: 8px;
+}
+
+.heading {
+  color: lightblue;
+  font-size: 28px;
+  fount-family: Arial, sans-serif;
+  margin: 0;
+}
